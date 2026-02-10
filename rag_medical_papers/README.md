@@ -7,7 +7,7 @@ A secure, AI-powered system designed for healthcare professionals to search thro
 **Core objective:** Prove that a RAG system delivers better, more accurate, and more grounded answers than a standalone base LLM for domain-specific medical queries.
 
 ## 🎥 Demo Video
-![Project Demo](demo_video.mp4)
+![Project Demo](demo_video.mov)
 
 ---
 
