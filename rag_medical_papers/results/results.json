@@ -1,0 +1,189 @@
+{
+  "metadata": {
+    "timestamp": "2026-02-10T15:57:25.688961",
+    "llm_provider": "groq",
+    "vector_store": "pinecone",
+    "num_queries": 5
+  },
+  "per_query_results": [
+    {
+      "query_id": 1,
+      "query": "What are the symptoms and treatment for a patient presenting with chest pain and shortness of breath after exercise?",
+      "metrics": {
+        "precision_at_5": 1.0,
+        "sim_with_top_doc": {
+          "rag": 0.2297,
+          "base": 0.1368
+        },
+        "rouge_proxy_f1": {
+          "rag": 0.3069,
+          "base": 0.21
+        },
+        "answer_relevance": {
+          "rag": 0.8889,
+          "base": 0.7222
+        },
+        "faithfulness": {
+          "rag": 0.5,
+          "base": 0.2911
+        }
+      },
+      "latency_seconds": {
+        "rag": 0.78,
+        "base": 0.75
+      },
+      "answers": {
+        "rag": "The provided context does not contain enough information to answer the question about symptoms and treatment for a patient presenting with chest pain and shortness of breath after exercise. The context mentions a patient presenting with chest pain radiating to the left arm, diagnosed with Acute Myocardial Infarction, and treated with Aspirin, Nitroglycerin, and referral to Cardiology. However, it does not mention shortness of breath after exercise. According to the review of systems, the patient denies any chest pain or shortness of breath (cited in three separate sections). Therefore, I cannot provide a specific answer to the question based on the given context.",
+        "base": "The patient's symptoms suggest acute coronary syndrome or a pulmonary issue. Symptoms may include: \n- Chest pain or discomfort (tightness, pressure, or heaviness)\n- Shortness of breath\n- Pain or discomfort in one or both arms, the back, neck, jaw, or stomach\n- Lightheadedness or dizziness\n- Fatigue\n\nTreatment involves:\n- Immediate medical attention, calling emergency services if severe\n- Oxygen therapy if saturation is low\n- Aspirin administration if no contraindications\n- ECG and cardiac biomarker testing to rule out myocardial infarction\n- Further evaluation with stress testing, echocardiogram, or coronary angiography as needed\n- Referral to a cardiologist for possible angioplasty, stenting, or other interventions."
+      },
+      "num_docs_retrieved": 5
+    },
+    {
+      "query_id": 2,
+      "query": "How should a sudden severe headache with blurred vision be diagnosed and managed?",
+      "metrics": {
+        "precision_at_5": 1.0,
+        "sim_with_top_doc": {
+          "rag": 0.1172,
+          "base": 0.0847
+        },
+        "rouge_proxy_f1": {
+          "rag": 0.3488,
+          "base": 0.153
+        },
+        "answer_relevance": {
+          "rag": 0.7692,
+          "base": 0.7692
+        },
+        "faithfulness": {
+          "rag": 0.3451,
+          "base": 0.3182
+        }
+      },
+      "latency_seconds": {
+        "rag": 1.43,
+        "base": 0.41
+      },
+      "answers": {
+        "rag": "The provided context does not contain enough information to fully answer the question about diagnosing and managing a sudden severe headache with blurred vision. However, it does mention a few cases with symptoms that may be related.\n\nOne case is a 30-year-old female with severe migraine headaches, photophobia, and nausea, diagnosed with Migraine without aura (cited from the first context document). Another case is a 60-year-old male with dizziness and blurred vision, but his symptoms seem to be related to his history of hypertension and diabetes, and a blood sugar level of 300 mg/dL (cited from the second context document).\n\nFor the 31-year-old female with confusion, slurred speech, and a history of migraine headaches, her symptoms seem more complex, including a \"flu-like illness,\" confusion, lethargy, emotional lability, and right facial weakness (cited from the third, fourth, and fifth context documents, which are identical).\n\nTo diagnose and manage a sudden severe headache with blurred vision, it would be essential to consider various potential causes, including but not limited to migraines, hypertension, diabetes, and other neurological or ophthalmological conditions. A thorough medical history, physical examination, and possibly further diagnostic tests (like MRI or blood tests) would be necessary to determine the underlying cause and appropriate management. \n\nSince the context does not provide a direct answer or sufficient information for a comprehensive diagnosis and management plan for a sudden severe headache with blurred vision, a medical professional would need to assess the patient's specific symptoms, history, and test results to provide an accurate diagnosis and treatment plan.",
+        "base": "A sudden severe headache with blurred vision is a medical emergency. Diagnosis involves immediate neurological assessment, CT or MRI scans to rule out subarachnoid hemorrhage or other intracranial pathology. Management includes stabilizing the patient, controlling blood pressure, and possibly neurosurgical intervention. Emergency medical services should be activated promptly."
+      },
+      "num_docs_retrieved": 5
+    },
+    {
+      "query_id": 3,
+      "query": "What is the differential diagnosis for a persistent cough with blood-tinged sputum?",
+      "metrics": {
+        "precision_at_5": 1.0,
+        "sim_with_top_doc": {
+          "rag": 0.1613,
+          "base": 0.1628
+        },
+        "rouge_proxy_f1": {
+          "rag": 0.1304,
+          "base": 0.1442
+        },
+        "answer_relevance": {
+          "rag": 0.8462,
+          "base": 0.8462
+        },
+        "faithfulness": {
+          "rag": 0.3261,
+          "base": 0.625
+        }
+      },
+      "latency_seconds": {
+        "rag": 0.51,
+        "base": 0.2
+      },
+      "answers": {
+        "rag": "The provided context does not contain enough information to determine the differential diagnosis for a persistent cough with blood-tinged sputum. The initial context mentions a patient with community-acquired pneumonia, but it does not provide details about blood-tinged sputum. The subsequent contexts appear to be unrelated to the initial patient and do not mention cough or blood-tinged sputum. Therefore, I cannot provide a differential diagnosis based on the given information.",
+        "base": "The differential diagnosis for a persistent cough with blood-tinged sputum includes pneumonia, bronchitis, tuberculosis, lung cancer, pulmonary embolism, and chronic obstructive pulmonary disease (COPD)."
+      },
+      "num_docs_retrieved": 5
+    },
+    {
+      "query_id": 4,
+      "query": "Describe the workup for a patient with abdominal pain after meals accompanied by nausea.",
+      "metrics": {
+        "precision_at_5": 1.0,
+        "sim_with_top_doc": {
+          "rag": 0.3415,
+          "base": 0.0769
+        },
+        "rouge_proxy_f1": {
+          "rag": 0.5179,
+          "base": 0.1221
+        },
+        "answer_relevance": {
+          "rag": 1.0,
+          "base": 0.9286
+        },
+        "faithfulness": {
+          "rag": 0.619,
+          "base": 0.194
+        }
+      },
+      "latency_seconds": {
+        "rag": 0.97,
+        "base": 0.51
+      },
+      "answers": {
+        "rag": "The provided context does not contain enough information to describe the workup for a patient with abdominal pain after meals accompanied by nausea. The context only mentions a patient with abdominal pain, but it does not specify that the pain is accompanied by nausea or that it occurs after meals. According to the context, the patient \"continues to have abdominal pain\" (as stated in the letter to Dr. XYZ), and the pain is \"essentially in the lower abdomen in the suprapubic region; however, on actual physical examination, he seems to complain of pain through his entire right side.\" The context does suggest that the patient's parents have considered a gastrointestinal origin for the pain and that the patient has been taking Detrol, which may have worsened the pain. It also mentions a diuretic renal scan that showed no evidence of obstruction and good differential function bilaterally. Additionally, the context suggests referring the patient to Pediatric Gastroenterology for evaluation if no gastrointestinal abnormalities are found, and then considering an endoscopy of the bladder to rule out anatomic abnormalities. However, this information is not specific to abdominal pain after meals accompanied by nausea.",
+        "base": "The workup for a patient with abdominal pain after meals accompanied by nausea typically includes:\n\n1. Medical history and physical exam\n2. Laboratory tests (e.g., complete blood count, electrolyte panel, liver function tests)\n3. Imaging studies (e.g., abdominal X-ray, ultrasound, or CT scan)\n4. Upper endoscopy or upper GI series to evaluate for peptic ulcer disease, gastroesophageal reflux disease, or other conditions.\n\nAdditional tests may be ordered based on the patient's symptoms and initial test results."
+      },
+      "num_docs_retrieved": 5
+    },
+    {
+      "query_id": 5,
+      "query": "What conditions should be considered in a young adult presenting with intermittent fever and joint pain?",
+      "metrics": {
+        "precision_at_5": 1.0,
+        "sim_with_top_doc": {
+          "rag": 0.127,
+          "base": 0.0667
+        },
+        "rouge_proxy_f1": {
+          "rag": 0.2211,
+          "base": 0.1023
+        },
+        "answer_relevance": {
+          "rag": 0.9375,
+          "base": 0.75
+        },
+        "faithfulness": {
+          "rag": 0.4889,
+          "base": 0.4091
+        }
+      },
+      "latency_seconds": {
+        "rag": 0.49,
+        "base": 0.2
+      },
+      "answers": {
+        "rag": "The context does not contain enough information to answer the question. The provided context documents are about a specific patient with community-acquired pneumonia, end-stage renal disease, and other medical conditions, but do not provide general information about conditions that should be considered in a young adult presenting with intermittent fever and joint pain.",
+        "base": "In a young adult presenting with intermittent fever and joint pain, conditions to consider include Rheumatoid Arthritis, Lupus, Lyme disease, and Juvenile Idiopathic Arthritis."
+      },
+      "num_docs_retrieved": 5
+    }
+  ],
+  "average_metrics": {
+    "precision_at_5": 1.0,
+    "sim_with_top_doc": {
+      "rag": 0.1953,
+      "base": 0.1056
+    },
+    "rouge_proxy_f1": {
+      "rag": 0.305,
+      "base": 0.1463
+    },
+    "answer_relevance": {
+      "rag": 0.8884,
+      "base": 0.8032
+    },
+    "faithfulness": {
+      "rag": 0.4558,
+      "base": 0.3675
+    }
+  }
+}
